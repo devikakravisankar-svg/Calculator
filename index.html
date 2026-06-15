@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Calc - Modern Glassmorphic Calculator</title>
+  <!-- Google Fonts - Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient floating blur circles for glassmorphic depth -->
+  <div class="bg-blur-circle bg-blur-1"></div>
+  <div class="bg-blur-circle bg-blur-2"></div>
+  <div class="bg-blur-circle bg-blur-3"></div>
+
+  <div class="app-container">
+    <div class="calculator">
+      <div class="calc-header">
+        <div class="calc-logo">
+          <span class="logo-dot"></span>
+          AURA CALC
+        </div>
+        <div class="calc-status" id="calc-status">
+          <span class="status-indicator"></span>
+          Ready
+        </div>
+      </div>
+      
+      <div class="calc-screen">
+        <div class="calc-screen-history" id="screen-history"></div>
+        <div class="calc-screen-current" id="screen-current">0</div>
+      </div>
+      
+      <div class="calc-buttons">
+        <button class="btn btn-fn" data-action="clear">AC</button>
+        <button class="btn btn-fn" data-action="backspace">⌫</button>
+        <button class="btn btn-fn" data-action="percent">%</button>
+        <button class="btn btn-op" data-action="divide">÷</button>
+        
+        <button class="btn btn-num">7</button>
+        <button class="btn btn-num">8</button>
+        <button class="btn btn-num">9</button>
+        <button class="btn btn-op" data-action="multiply">×</button>
+        
+        <button class="btn btn-num">4</button>
+        <button class="btn btn-num">5</button>
+        <button class="btn btn-num">6</button>
+        <button class="btn btn-op" data-action="subtract">−</button>
+        
+        <button class="btn btn-num">1</button>
+        <button class="btn btn-num">2</button>
+        <button class="btn btn-num">3</button>
+        <button class="btn btn-op" data-action="add">+</button>
+        
+        <button class="btn btn-fn" data-action="toggle-sign">±</button>
+        <button class="btn btn-num">0</button>
+        <button class="btn btn-num">.</button>
+        <button class="btn btn-equals" data-action="calculate">=</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
